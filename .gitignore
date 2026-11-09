@@ -5,6 +5,7 @@
 /public/hot
 
 /public/build
+.env
 
 /public/storage
 
@@ -31,6 +32,7 @@ Homestead.yaml
 npm-debug.log
 
 /.idea
+/.vscode
 
 
 config.bat
